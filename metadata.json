@@ -1,0 +1,6 @@
+{
+  "name": "Anaviya Jewellers",
+  "description": "Luxury artificial jewellery boutique in Pakistan offering handcrafted Kundan necklace sets, bridal bangles, royal jhumka earrings, and statement rings with nationwide Cash on Delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
